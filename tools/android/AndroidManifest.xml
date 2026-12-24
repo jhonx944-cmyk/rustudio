@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="io.github.rippelz.rustudio"
@@ -21,7 +22,7 @@
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 
     <application
-        android:label="Rustudio"
+        android:label="X Studio Pro"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
         android:hasCode="true"
@@ -33,7 +34,7 @@
 
         <activity
             android:name="io.github.rippelz.rustudio.RustudioActivity"
-            android:label="Rustudio"
+            android:label="X Studio Pro"
             android:exported="true"
             android:launchMode="singleTask"
             android:screenOrientation="fullUser"
@@ -51,14 +52,12 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
-            <!-- Firebase Test Lab Game Loop automated test entrypoint -->
             <intent-filter>
                 <action android:name="com.google.intent.action.TEST_LOOP" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:mimeType="application/javascript" />
             </intent-filter>
 
-            <!-- Open Roblox place / model files via Files / Share -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -91,7 +90,7 @@
             android:foregroundServiceType="specialUse">
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="Keeps the active Rustudio 3D editor session, unsaved place state, and Team Create connection alive while switching between apps." />
+                android:value="Keeps the active X Studio Pro 3D editor session, unsaved place state, and Team Create connection alive while switching between apps." />
         </service>
     </application>
 </manifest>
